@@ -287,173 +287,15 @@ font-weight:600;
 </div>
 
 <div class="filter-buttons">
-<button class="active" onclick="filterItems('all',this)">All</button>
-<button onclick="filterItems('veg',this)">Veg</button>
-<button onclick="filterItems('nonveg',this)">Non-Veg</button>
-<button onclick="filterItems('drinks',this)">Drinks</button>
+<button type="button" class="active" data-category="all">All</button>
+<button type="button" data-category="veg">Veg</button>
+<button type="button" data-category="nonveg">Non-Veg</button>
+<button type="button" data-category="drinks">Drinks</button>
 </div>
 
-<div class="menu-grid">
+<div class="menu-grid" id="menuGrid"></div>
 
-<div class="menu-card" data-category="nonveg" data-item="Burger">
-<img src="https://images.unsplash.com/photo-1550547660-d9450f859349" alt="Burger">
-<div class="menu-content">
-<h3>Burger</h3>
-<p class="price">₹149</p>
-<div class="qty-controls">
-<button type="button" onclick="changeQty('Burger',149,-1)">-</button>
-<span class="item-qty" data-qty-for="Burger">0</span>
-<button type="button" onclick="changeQty('Burger',149,1)">+</button>
-</div>
-</div>
-</div>
-
-<div class="menu-card" data-category="veg" data-item="Paneer Butter Masala">
-<img src="https://tse4.mm.bing.net/th/id/OIP.IZbxlBWbALwRlTHY0qxLdQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Paneer Butter Masala">
-<div class="menu-content">
-<h3>Paneer Butter Masala</h3>
-<p class="price">₹199</p>
-<div class="qty-controls">
-<button type="button" onclick="changeQty('Paneer Butter Masala',199,-1)">-</button>
-<span class="item-qty" data-qty-for="Paneer Butter Masala">0</span>
-<button type="button" onclick="changeQty('Paneer Butter Masala',199,1)">+</button>
-</div>
-</div>
-</div>
-
-<div class="menu-card" data-category="veg" data-item="Noodles">
-<img src="https://tse2.mm.bing.net/th/id/OIP.mjlb9Vd6kubM9ZEnvva9ywHaE2?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Noodles">
-<div class="menu-content">
-<h3>Noodles</h3>
-<p class="price">₹139</p>
-<div class="qty-controls">
-<button type="button" onclick="changeQty('Noodles',139,-1)">-</button>
-<span class="item-qty" data-qty-for="Noodles">0</span>
-<button type="button" onclick="changeQty('Noodles',139,1)">+</button>
-</div>
-</div>
-</div>
-
-<div class="menu-card" data-category="nonveg" data-item="Chicken Fried Rice">
-<img src="https://wallpaperaccess.com/full/9919610.jpg" alt="Chicken Fried Rice">
-<div class="menu-content">
-<h3>Chicken Fried Rice</h3>
-<p class="price">₹119</p>
-<div class="qty-controls">
-<button type="button" onclick="changeQty('Chicken Fried Rice',119,-1)">-</button>
-<span class="item-qty" data-qty-for="Chicken Fried Rice">0</span>
-<button type="button" onclick="changeQty('Chicken Fried Rice',119,1)">+</button>
-</div>
-</div>
-</div>
-
-<div class="menu-card" data-category="veg" data-item="Rumali roti">
-<img src="https://i.pinimg.com/736x/c3/8c/a3/c38ca366c949f8c0df9a169b08643385.jpg" alt="Rumali roti">
-<div class="menu-content">
-<h3>Rumali roti</h3>
-<p class="price">₹149</p>
-<div class="qty-controls">
-<button type="button" onclick="changeQty('Rumali roti',149,-1)">-</button>
-<span class="item-qty" data-qty-for="Rumali roti">0</span>
-<button type="button" onclick="changeQty('Rumali roti',149,1)">+</button>
-</div>
-</div>
-</div>
-
-<div class="menu-card" data-category="nonveg" data-item="Mandi">
-<img src="https://biryaaniwala.com/wp-content/uploads/2024/07/Mandi-Biryani-Franchise.jpg" alt="Mandi">
-<div class="menu-content">
-<h3>Mandi</h3>
-<p class="price">₹539</p>
-<div class="qty-controls">
-<button type="button" onclick="changeQty('Mandi',539,-1)">-</button>
-<span class="item-qty" data-qty-for="Mandi">0</span>
-<button type="button" onclick="changeQty('Mandi',539,1)">+</button>
-</div>
-</div>
-</div>
-
-<div class="menu-card" data-category="nonveg" data-item="Chicken Wings">
-<img src="https://images.unsplash.com/photo-1562967916-eb82221dfb92" alt="Chicken Wings">
-<div class="menu-content">
-<h3>Chicken Wings</h3>
-<p class="price">₹229</p>
-<div class="qty-controls">
-<button type="button" onclick="changeQty('Chicken Wings',229,-1)">-</button>
-<span class="item-qty" data-qty-for="Chicken Wings">0</span>
-<button type="button" onclick="changeQty('Chicken Wings',229,1)">+</button>
-</div>
-</div>
-</div>
-
-<div class="menu-card" data-category="veg" data-item="Meals">
-<img src="https://i.pinimg.com/736x/d1/30/ff/d130ff117258347ac536d74e0d1c6ea3.jpg" alt="Meals">
-<div class="menu-content">
-<h3>Meals</h3>
-<p class="price">₹229</p>
-<div class="qty-controls">
-<button type="button" onclick="changeQty('Meals',229,-1)">-</button>
-<span class="item-qty" data-qty-for="Meals">0</span>
-<button type="button" onclick="changeQty('Meals',229,1)">+</button>
-</div>
-</div>
-</div>
-
-<div class="menu-card" data-category="drinks" data-item="Soft Drink">
-<img src="https://media.istockphoto.com/photos/soda-splash-picture-id181878115?k=20&m=181878115&s=612x612&w=0&h=0jsK7YeSm6x0cFHFpYMC7oSRsTX5ilkq-ZaAKacPkBI=" alt="Soft Drink">
-<div class="menu-content">
-<h3>Soft Drink</h3>
-<p class="price">₹49</p>
-<div class="qty-controls">
-<button type="button" onclick="changeQty('Soft Drink',49,-1)">-</button>
-<span class="item-qty" data-qty-for="Soft Drink">0</span>
-<button type="button" onclick="changeQty('Soft Drink',49,1)">+</button>
-</div>
-</div>
-</div>
-
-<div class="menu-card" data-category="drinks" data-item="Mocktails">
-<img src="https://tse2.mm.bing.net/th/id/OIP.RatHaQfwexN971jlzZpOPQHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Mocktails">
-<div class="menu-content">
-<h3>Mocktails</h3>
-<p class="price">₹49</p>
-<div class="qty-controls">
-<button type="button" onclick="changeQty('Mocktails',49,-1)">-</button>
-<span class="item-qty" data-qty-for="Mocktails">0</span>
-<button type="button" onclick="changeQty('Mocktails',49,1)">+</button>
-</div>
-</div>
-</div>
-
-<div class="menu-card" data-category="drinks" data-item="Cup Cake">
-<img src="https://wallpaperaccess.com/full/264881.jpg" alt="Cup Cake">
-<div class="menu-content">
-<h3>Cup Cake</h3>
-<p class="price">₹49</p>
-<div class="qty-controls">
-<button type="button" onclick="changeQty('Cup Cake',49,-1)">-</button>
-<span class="item-qty" data-qty-for="Cup Cake">0</span>
-<button type="button" onclick="changeQty('Cup Cake',49,1)">+</button>
-</div>
-</div>
-</div>
-
-<div class="menu-card" data-category="drinks" data-item="Ice Cream">
-<img src="https://tse2.mm.bing.net/th/id/OIP.NmwZKpqilmaWL_-7-N2XrQHaEx?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Ice Cream">
-<div class="menu-content">
-<h3>Ice Cream</h3>
-<p class="price">₹99</p>
-<div class="qty-controls">
-<button type="button" onclick="changeQty('Ice Cream',99,-1)">-</button>
-<span class="item-qty" data-qty-for="Ice Cream">0</span>
-<button type="button" onclick="changeQty('Ice Cream',99,1)">+</button>
-</div>
-</div>
-</div>
-
-</div>
-
-<p id="emptyMenuMsg" class="empty-menu">No dishes match your search.</p>
+<p id="emptyMenuMsg" class="empty-menu">Loading menu...</p>
 
 </section>
 
@@ -462,6 +304,7 @@ font-weight:600;
 <script src="js/cart.js"></script>
 <script>
 let cart = getCart();
+let menuItems = [];
 let activeCategory = "all";
 let toastTimer = null;
 
@@ -492,6 +335,55 @@ saveCart(cart);
 updateUI();
 }
 
+function renderMenu(items){
+const grid = document.getElementById("menuGrid");
+grid.innerHTML = "";
+
+items.forEach((item)=>{
+const card = document.createElement("div");
+card.className = "menu-card";
+card.dataset.category = item.category;
+card.dataset.item = item.name;
+
+const img = document.createElement("img");
+img.src = item.image;
+img.alt = item.name;
+
+const content = document.createElement("div");
+content.className = "menu-content";
+
+const title = document.createElement("h3");
+title.textContent = item.name;
+
+const price = document.createElement("p");
+price.className = "price";
+price.textContent = "₹" + item.price;
+
+const controls = document.createElement("div");
+controls.className = "qty-controls";
+
+const minusBtn = document.createElement("button");
+minusBtn.type = "button";
+minusBtn.textContent = "-";
+minusBtn.addEventListener("click", ()=>changeQty(item.name, item.price, -1));
+
+const qtySpan = document.createElement("span");
+qtySpan.className = "item-qty";
+qtySpan.dataset.qtyFor = item.name;
+qtySpan.textContent = String(getItemQuantity(cart, item.name));
+
+const plusBtn = document.createElement("button");
+plusBtn.type = "button";
+plusBtn.textContent = "+";
+plusBtn.addEventListener("click", ()=>changeQty(item.name, item.price, 1));
+
+controls.append(minusBtn, qtySpan, plusBtn);
+content.append(title, price, controls);
+card.append(img, content);
+grid.appendChild(card);
+});
+}
+
 function applyMenuFilters(){
 const query = (document.getElementById("menuSearch").value || "").trim().toLowerCase();
 let visibleCount = 0;
@@ -504,21 +396,46 @@ item.style.display = show ? "flex" : "none";
 if(show) visibleCount++;
 });
 
-document.getElementById("emptyMenuMsg").style.display = visibleCount === 0 ? "block" : "none";
+const emptyMsg = document.getElementById("emptyMenuMsg");
+emptyMsg.textContent = "No dishes match your search.";
+emptyMsg.style.display = visibleCount === 0 ? "block" : "none";
 }
 
-function filterItems(category,btn){
-activeCategory = category;
+async function loadMenu(){
+const emptyMsg = document.getElementById("emptyMenuMsg");
+emptyMsg.textContent = "Loading menu...";
+emptyMsg.style.display = "block";
+
+try{
+const response = await fetch("/api/menu");
+const payload = await response.json();
+if(!response.ok || !payload.success || !Array.isArray(payload.data)){
+throw new Error(payload.message || "Failed to load menu");
+}
+menuItems = payload.data;
+renderMenu(menuItems);
+applyMenuFilters();
+updateUI();
+}catch(err){
+emptyMsg.textContent = "Could not load menu from backend. Start server: node backend/server.js";
+emptyMsg.style.display = "block";
+}
+}
+
+document.querySelectorAll(".filter-buttons button").forEach((btn)=>{
+btn.addEventListener("click", ()=>{
+activeCategory = btn.dataset.category;
 document.querySelectorAll(".filter-buttons button")
 .forEach((b)=>b.classList.remove("active"));
-
 btn.classList.add("active");
 applyMenuFilters();
-}
+});
+});
 
 document.getElementById("menuSearch").addEventListener("input", applyMenuFilters);
 
 updateUI();
+loadMenu();
 </script>
 
 </body>
