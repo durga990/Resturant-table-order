@@ -1,4 +1,5 @@
 const CART_STORAGE_KEY = "cart";
+
 /** Read the cart array safely from localStorage. */
 function getCart() {
   try {
@@ -9,27 +10,33 @@ function getCart() {
     return [];
   }
 }
+
 /** Persist the cart array to localStorage. */
 function saveCart(cart) {
   localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(cart));
 }
+
 /** Remove all items from cart storage. */
 function clearCartStorage() {
   localStorage.removeItem(CART_STORAGE_KEY);
 }
+
 /** Return total item quantity across the cart. */
 function getCartCount(cart) {
   return cart.reduce((sum, item) => sum + Number(item.qty || 0), 0);
 }
+
 /** Calculate total price for all items currently in the cart. */
 function calculateCartTotal(cart) {
   return cart.reduce((sum, item) => sum + Number(item.price) * Number(item.qty), 0);
 }
+
 /** Return the current quantity of a single menu item in the cart. */
 function getItemQuantity(cart, name) {
   const found = cart.find((item) => item.name === name);
   return found ? Number(found.qty) : 0;
 }
+
 /** Add, increment, decrement, or remove a menu item cleanly. */
 function updateCartItem(cart, name, price, delta) {
   const next = cart.map((item) => ({ ...item }));
@@ -43,6 +50,7 @@ function updateCartItem(cart, name, price, delta) {
     }
     return { cart: next, status: "updated" };
   }
+
   if (delta > 0) {
     next.push({ name, price: Number(price), qty: 1 });
     return { cart: next, status: "added" };
