@@ -407,7 +407,7 @@ emptyMsg.textContent = "Loading menu...";
 emptyMsg.style.display = "block";
 
 try{
-const response = await fetch("/api/menu");
+const response = await fetch("https://resturant-table-order.onrender.com/api/menu");
 const payload = await response.json();
 if(!response.ok || !payload.success || !Array.isArray(payload.data)){
 throw new Error(payload.message || "Failed to load menu");
